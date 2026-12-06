@@ -2,7 +2,7 @@
 
 Selección de fichas docentes generadas a partir de noticias clasificadas.
 
-Fecha de generación: 5 DIC 2026
+Fecha de generación: 6 DIC 2026
 
 ---
 
